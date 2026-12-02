@@ -29,7 +29,9 @@ input {
   width: 100%;
 }
 
-label { display: block; font-weight: 600; }`r`n`r`nbutton {
+label { display: block; font-weight: 600; }
+
+button {
   background-color: #4caf50;
   color: white;
   padding: 10px;
