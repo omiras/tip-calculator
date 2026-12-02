@@ -32,7 +32,7 @@ Para escribir el resultado en la página, usa `.textContent` en el elemento de s
 
 ## Ayuda con IA
 
-Si necesitas una pista, usa [PROMPT-PARA-IA.md](PROMPT-PARA-IA.md) para pedir orientación paso a paso sin recibir el ejercicio resuelto.
+Antes de hacer tu pregunta a ChatGPT, copia y pega **todo** el contenido de [PROMPT-PARA-IA.md](PROMPT-PARA-IA.md). Así recibirás pistas paso a paso sin que la IA te entregue el ejercicio resuelto.
 
 ## Créditos
 
