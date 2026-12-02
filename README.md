@@ -1,6 +1,6 @@
 # Calculador de propinas
 
-[Haz click para ver una demo de la app](https://demo.100jsprojects.com/tip-calculator). Esta versión usa un formulario y muestra tanto la propina como el total.
+[Haz click para ver una demo de la app](https://demo.100jsprojects.com/tip-calculator). Esta versión mantiene la interfaz original y usa un formulario para calcular el total.
 
 Abre `index.html` en el navegador. El HTML y el CSS ya están preparados: completa `index.js`.
 
@@ -8,12 +8,12 @@ Abre `index.html` en el navegador. El HTML y el CSS ya están preparados: comple
 
 1. El usuario escribe el importe de la cuenta y el porcentaje de propina.
 2. Al enviar el formulario con **Calcular** o con **Enter**, se calcula la propina: `importe × porcentaje / 100`.
-3. Se muestra la propina y el total a pagar (`importe + propina`) con dos decimales. Por ejemplo, con 40 € y 10 %, la propina es 4,00 € y el total es 44,00 €.
+3. Se muestra el total a pagar (`importe + propina`) en `#total`, con dos decimales. Por ejemplo, con 40 € y 10 %, el total es 44,00 €.
 4. El formulario no debe recargar la página al calcular.
 
 ## Pistas
 
-Recupera el formulario (`#tip-form`), los dos campos (`#bill` y `#tip`) y los elementos de resultado (`#tip-amount` y `#total`) con `document.querySelector`. Asocia el evento `submit` al **formulario**, no al botón:
+Recupera el formulario (`#tip-form`), los dos campos (`#bill` y `#tip`) y el elemento de resultado (`#total`) con `document.querySelector`. Asocia el evento `submit` al **formulario**, no al botón:
 
 ```js
 formulario.addEventListener("submit", function (event) {
@@ -37,3 +37,4 @@ Antes de hacer tu pregunta a ChatGPT, copia y pega **todo** el contenido de [PRO
 ## Créditos
 
 Adaptado del [Tip Calculator de 100 JS Projects](https://www.100jsprojects.com/project/tip-calculator).
+
