@@ -29,7 +29,7 @@ input {
   width: 100%;
 }
 
-button {
+label { display: block; font-weight: 600; }`r`n`r`nbutton {
   background-color: #4caf50;
   color: white;
   padding: 10px;
@@ -46,8 +46,9 @@ button:hover {
   background-color: #45a049;
 }
 
-#total {
+#tip-amount, #total {
   font-size: 24px;
   font-weight: bold;
   margin-top: 10px;
 }
+

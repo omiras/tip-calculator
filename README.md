@@ -1,17 +1,39 @@
 # Calculador de propinas
 
-[Demo app](https://demo.100jsprojects.com/tip-calculator)
+[Haz click para ver una demo de la app](https://demo.100jsprojects.com/tip-calculator). Esta versión usa un formulario y muestra tanto la propina como el total.
 
-![tip calculator](tipcalc.jpg)
+Abre `index.html` en el navegador. El HTML y el CSS ya están preparados: completa `index.js`.
 
-Una sencilla App para saber cuál será el precio de la cuenta final una vez aplicada la propina
+## Qué debe hacer
 
-1. El usuario rellena el campo _bill amount_ con el precio total de la cuenta
-2. Se añade el % de propina
-3. Clic en el botón _Calculate_ para obtener el precio final de la cuenta.
+1. El usuario escribe el importe de la cuenta y el porcentaje de propina.
+2. Al enviar el formulario con **Calcular** o con **Enter**, se calcula la propina: `importe × porcentaje / 100`.
+3. Se muestra la propina y el total a pagar (`importe + propina`) con dos decimales. Por ejemplo, con 40 € y 10 %, la propina es 4,00 € y el total es 44,00 €.
+4. El formulario no debe recargar la página al calcular.
 
-Este ejercicio usa controles de formulario para almancer los valores. Recuerda que debes acceder a la propiedad [value](https://www.w3schools.com/jsref/prop_text_value.asp) para recuperar o actualizar el valor de un _input_
+## Pistas
+
+Recupera el formulario (`#tip-form`), los dos campos (`#bill` y `#tip`) y los elementos de resultado (`#tip-amount` y `#total`) con `document.querySelector`. Asocia el evento `submit` al **formulario**, no al botón:
+
+```js
+formulario.addEventListener("submit", function (event) {
+  event.preventDefault(); // Evita el envío normal y la recarga de la página.
+  // Lee los campos, calcula y muestra el resultado aquí.
+});
+```
+
+Un `<input>` guarda lo que escribe el usuario en `.value`. Ese valor llega como **texto**, incluso si el campo es `type="number"`. Conviértelo antes de sumar:
+
+```js
+const importe = Number(document.querySelector("#bill").value);
+```
+
+Para escribir el resultado en la página, usa `.textContent` en el elemento de salida. Puedes usar `toFixed(2)` para mostrar dos decimales. Comprueba también un porcentaje 0 y varios importes con céntimos.
+
+## Ayuda con IA
+
+Si necesitas una pista, usa [PROMPT-PARA-IA.md](PROMPT-PARA-IA.md) para pedir orientación paso a paso sin recibir el ejercicio resuelto.
 
 ## Créditos
 
-Este ejercicio pertenece a la colección [100 JS Projects](https://www.100jsprojects.com/)
+Adaptado del [Tip Calculator de 100 JS Projects](https://www.100jsprojects.com/project/tip-calculator).
